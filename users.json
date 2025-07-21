@@ -1,0 +1,119 @@
+{
+  "users": [
+    {
+      "id": "12685e0f-0b6b-4bc3-8a66-adf8a1bcca7e",
+      "username": "admin",
+      "email": "admin_user@example.com",
+      "mappingValue": "demo",
+      "dashboards": [],
+      "password": "$2a$10$x7.cCHxV36rbBoJY/WoO6uYB4oKr.j2eGtkgcdIiC3KHHKU6aoEO2",
+      "lastLogin": "2025-07-21T13:24:02.409Z"
+    },
+    {
+      "id": "e74a3a46-2cc3-43e8-928c-fb82a77f8582",
+      "username": "jamie",
+      "email": "jamie.morrison@domo.com",
+      "mappingValue": "adflock",
+      "dashboards": [
+        {
+          "embedID": "Y7vOn",
+          "name": "Adflock",
+          "filter": []
+        }
+      ],
+      "password": "$2a$10$ZrodPav1Po95fAQ5KEwbTuduYvyYoIZVktpVuxcJemDkA4EUxBQem",
+      "invitedBy": "12685e0f-0b6b-4bc3-8a66-adf8a1bcca7e",
+      "domoRole": "",
+      "sidebarPinned": true,
+      "lastLogin": "2025-07-21T11:57:02.666Z"
+    },
+    {
+      "id": "c5516482-fa3b-4952-b7a4-9b95af153dd9",
+      "username": "sarah@thegrind.com",
+      "email": "sarah@thegrind.com",
+      "mappingValue": "",
+      "dashboards": [
+        {
+          "embedID": "Y7vOn",
+          "name": "Adflock",
+          "filter": [
+            {
+              "column": "Company",
+              "operator": "IN",
+              "values": [
+                "The Grind"
+              ]
+            }
+          ]
+        }
+      ],
+      "password": "$2a$10$o4IFcVC4RSuli5ziFsdYSODTL.p6Lbvlibnea8n4IDAKxKExQhw7G",
+      "invitedBy": "e74a3a46-2cc3-43e8-928c-fb82a77f8582",
+      "domoRole": "",
+      "sidebarPinned": true,
+      "lastLogin": "2025-07-21T14:06:00.613Z"
+    },
+    {
+      "id": "7558cfa9-3ab7-4f0f-a582-bf4400336c33",
+      "username": "mike@gadgett.com",
+      "email": "mike@gadgett.com",
+      "mappingValue": "",
+      "dashboards": [
+        {
+          "embedID": "Y7vOn",
+          "name": "AdFlock",
+          "filter": [
+            {
+              "column": "Company",
+              "operator": "IN",
+              "values": [
+                "Gadgett"
+              ]
+            }
+          ]
+        }
+      ],
+      "password": "$2a$10$vgwe7ROUSx.GaH7.1XPoquN6D7RZjzIWCmhnvP6kvU7tS9oV5LdBu",
+      "invitedBy": "12685e0f-0b6b-4bc3-8a66-adf8a1bcca7e",
+      "domoRole": "",
+      "sidebarPinned": true,
+      "lastLogin": "2025-07-21T13:17:53.770Z"
+    },
+    {
+      "id": "425985dd-706c-4a0c-a4d8-802eae458a2b",
+      "username": "admin@adflock.com",
+      "email": "admin@adflock.com",
+      "mappingValue": "",
+      "dashboards": [
+        {
+          "embedID": "Y7vOn",
+          "name": "AdFlock",
+          "filter": []
+        }
+      ],
+      "password": "$2a$10$M4W2QHiGVbKcNiy1lHH8JOfMIG/1psyvriPkBWp3SwRkLAk0iiQD6",
+      "invitedBy": "12685e0f-0b6b-4bc3-8a66-adf8a1bcca7e",
+      "domoRole": "",
+      "sidebarPinned": true,
+      "lastLogin": "2025-07-21T14:09:12.426Z"
+    },
+    {
+      "id": "abb952f6-83eb-4a8c-87ee-699ce6599409",
+      "username": "jason@thegrind.com",
+      "email": "jason@thegrind.com",
+      "mappingValue": "thegrind",
+      "dashboards": [
+        {
+          "embedID": "",
+          "name": "",
+          "filter": []
+        }
+      ],
+      "password": "$2a$10$BnhOKogut5kllcUuigm9/e8KmCQSsjFHATR3n2lgNEftBTAQ9STbC",
+      "invitedBy": "12685e0f-0b6b-4bc3-8a66-adf8a1bcca7e",
+      "domoRole": "",
+      "sidebarPinned": true,
+      "lastLogin": "2025-07-21T13:29:46.126Z"
+    }
+  ]
+}
