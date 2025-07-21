@@ -98,10 +98,12 @@ export async function PUT(req: NextRequest) {
       targetUser.password = await bcrypt.hash(body.password, 10)
     }
     // Always allow domoRole to be updated
-    if ('domoRole' in body) {
+    if (body.domoRole !== undefined) {
       targetUser.domoRole = body.domoRole
     }
-    await db.write()
+    if (process.env.NODE_ENV !== 'production') {
+      await (db as any).write()
+    }
 
     // Process dashboards for the response
     const processedDashboards = (targetUser.dashboards || []).map(
@@ -149,10 +151,13 @@ export async function DELETE(req: NextRequest) {
       return NextResponse.json({ message: 'User not found' }, { status: 404 })
     }
 
-    // Remove the user from the database (no role checks)
-    db.data.users = ((db.data.users as User[]).filter((u) => u.id !== userId)) as User[]
-    await db.write()
-
+    // Remove the user from the database
+    db.data.users = db.data.users.filter((u) => u.id !== userId)
+    
+    if (process.env.NODE_ENV !== 'production') {
+      await (db as any).write()
+    }
+    
     return NextResponse.json({ message: 'User deleted successfully' })
   } catch (err: any) {
     return NextResponse.json({ message: err.message }, { status: 500 })

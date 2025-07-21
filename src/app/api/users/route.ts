@@ -120,7 +120,9 @@ export async function POST(req: NextRequest) {
       sidebarPinned: true, // Set default to pinned
     }
     ;(db.data.users as User[]).push(newUser)
-    await db.write()
+    if (process.env.NODE_ENV !== 'production') {
+      await (db as any).write()
+    }
     return NextResponse.json(newUser, { status: 201 })
   } catch (err: any) {
     return NextResponse.json(

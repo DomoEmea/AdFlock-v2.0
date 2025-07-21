@@ -52,7 +52,9 @@ export async function POST(req: NextRequest) {
       )
     }
     loggedOnUser.lastLogin = new Date()
-    await db.write()
+    if (process.env.NODE_ENV !== 'production') {
+      await (db as any).write()
+    }
     const token = jwt.sign({ id: loggedOnUser.id }, JWT_SECRET, {
       expiresIn: '1h',
     })
